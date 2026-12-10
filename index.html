@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AGI Compass | Strategy Lab</title>
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<main>
+<small>INDEPENDENT RESEARCH PROTOTYPE / v0.1</small>
+<h1>AGI Compass</h1>
+<p>Explore strategic trade-offs for a safe and beneficial transition to advanced AI. All model inputs are illustrative assumptions, not forecasts or empirical risk estimates.</p>
+<nav>
+<a href="#race">Competition</a>
+<a href="#progress">Progress</a>
+<a href="#risk">Risk</a>
+<a href="#defence">Defences</a>
+<a href="#action">Action</a>
+</nav>
+<section id="race">
+<h2>01 / Competition and cooperation</h2>
+<p>Two hypothetical developers choose between a safety commitment and racing. Payoffs are normalized utility units, not money.</p>
+<label>Private advantage from racing <output id="bV">
+</output>
+<input id="b" type="range" min="0" max="10" value="5">
+</label>
+<label>Shared safety benefit per cooperating lab <output id="sV">
+</output>
+<input id="s" type="range" min="0" max="10" value="3">
+</label>
+<label>Expected cost of breaking a commitment <output id="pV">
+</output>
+<input id="p" type="range" min="0" max="10" value="1">
+</label>
+<table>
+<thead>
+<tr>
+<th>A / B</th>
+<th>Cooperate</th>
+<th>Race</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<th>Cooperate</th>
+<td id="cc">
+</td>
+<td id="cr">
+</td>
+</tr>
+<tr>
+<th>Race</th>
+<td id="rc">
+</td>
+<td id="rr">
+</td>
+</tr>
+</tbody>
+</table>
+<p class="result" id="eq">
+</p>
+<p class="muted">Model: each player receives s times the number of cooperating players, plus b minus p if racing. Cooperation is individually preferred when s + p exceeds b. No claim that real institutions follow this model.</p>
+</section>
+<section id="progress">
+<h2>02 / AI progress scenarios</h2>
+<p>Explore a hypothetical capability index with constant annual growth. The index is not a measure of AGI.</p>
+<label>Annual growth assumption (%) <output id="gV">
+</output>
+<input id="g" type="range" min="0" max="100" value="35">
+</label>
+<label>Years <output id="yV">
+</output>
+<input id="y" type="range" min="1" max="10" value="5">
+</label>
+<svg viewBox="0 0 600 160" role="img" aria-label="Illustrative capability index trajectory">
+<path d="M40 10V135H590" stroke="#8293aa" fill="none"/>
+<polyline id="curve" fill="none" stroke="#5dd5c5" stroke-width="3"/>
+<text x="45" y="155" fill="#aabbd1" font-size="12">Today</text>
+<text x="540" y="155" fill="#aabbd1" font-size="12" id="endyear">
+</text>
+</svg>
+<p class="result" id="growth">
+</p>
+<p class="muted">Index = 1 × (1 + growth)^years. Chart rescales to the selected endpoint; use the numeric result for comparisons. Constant growth ignores bottlenecks and discontinuities.</p>
+</section>
+<section id="risk">
+<h2>03 / Systemic risk assessment</h2>
+<p>Choose a high-level concern. Record your own evidence and counterarguments rather than treating a score as a probability.</p>
+<select id="riskChoice">
+<option>Concentration of power</option>
+<option>Gradual human disempowerment</option>
+<option>Loss of effective oversight</option>
+</select>
+<p id="riskText">
+</p>
+<label>Evidence and counterarguments<textarea id="evidence" placeholder="What supports this concern? What would change your mind?">
+</textarea>
+</label>
+</section>
+<section id="defence">
+<h2>04 / Defence in depth</h2>
+<p>Illustrative effectiveness assumptions for three protective layers, conditional on earlier layers failing.</p>
+<div id="layers">
+</div>
+<p class="result" id="residual">
+</p>
+<p class="muted">Residual exposure fraction = product of conditional failure fractions. A shared failure scenario instead assumes every layer fails simultaneously. This is a sensitivity exercise, not an estimate of catastrophic risk.</p>
+<label>Shared failure scenario weight (%) <output id="fV">
+</output>
+<input id="f" type="range" min="0" max="100" value="20">
+</label>
+</section>
+<section id="action">
+<h2>05 / Prioritize and contribute</h2>
+<p>Compare illustrative intervention scores (1–5) by importance, feasibility and neglectedness. Change weights to see how priorities shift.</p>
+<div id="weights">
+</div>
+<table>
+<thead>
+<tr>
+<th>Intervention</th>
+<th>Importance / feasibility / neglectedness</th>
+<th>Score</th>
+</tr>
+</thead>
+<tbody id="ranking">
+</tbody>
+</table>
+<label>Your next step<textarea id="plan" placeholder="What will you do, who could review it, and what evidence would change your plan?">
+</textarea>
+</label>
+<button id="download">Export research notes (.txt)</button>
+</section>
+</main>
+<script defer src="js/common.js">
+</script>
+<script defer src="js/competition.js">
+</script>
+<script defer src="js/progress.js">
+</script>
+<script defer src="js/risk.js">
+</script>
+<script defer src="js/defence.js">
+</script>
+<script defer src="js/interventions.js">
+</script>
+<script defer src="js/export.js">
+</script>
+<script defer src="js/app.js">
+</script>
+</body>
+</html>
