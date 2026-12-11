@@ -1,17 +1,22 @@
 # AGI Compass
 
-An interactive framework for exploring the strategic challenges surrounding Artificial General Intelligence (AGI), including AI competition, capability progress, systemic risks, and safety interventions.
+An interactive framework exploring AGI strategy through AI developer competition, capability trajectories, systemic risks, and safety interventions.
 
 ## Overview
 
-AGI Compass is an educational project that uses simplified models and interactive simulations to examine strategic questions surrounding the development of advanced AI systems.
+AGI Compass uses simplified models and interactive simulations to examine strategic questions surrounding the development of advanced AI systems.
 
 It explores how competitive incentives, AI progress, potential risks, and layered safeguards interact, providing a structured way to reason about pathways toward safer AI development.
 
 ## Modules
 
 ### 1. Competition
-A two-player game-theoretic model exploring cooperation versus competitive AI development, including the effects of shared benefits and racing incentives.
+A simplified two-player game-theoretic simulation modelling strategic interactions between competing AI developers.
+
+- Explores cooperation versus competitive AI development.
+- Examines incentives around capability advancement and safety investment.
+- Models how competitive pressures and shared benefits influence strategic decisions.
+- Allows assumptions to be adjusted to explore different cooperation and competition outcomes.
 
 ### 2. Progress
 An illustrative capability growth model for exploring alternative AI progress trajectories under different assumptions.
@@ -34,23 +39,12 @@ The project combines:
 - Defence-in-depth modelling.
 - Multi-criteria decision analysis.
 
-## Technology Stack
-
-- HTML5
-- CSS3
-- Vanilla JavaScript
-
-No external dependencies or API keys required.
-
 ## Demo
 
 Run the netlify deployment link above.
 
 ## Limitations
 
-AGI Compass is an exploratory educational prototype. Its quantitative parameters are illustrative rather than empirically calibrated. Capability trajectories are not AGI forecasts, risk assessments are qualitative, and intervention scores involve subjective assumptions.
+AGI Compass is an exploratory prototype. Its quantitative parameters are illustrative rather than empirically calibrated. Capability trajectories are not AGI forecasts, risk assessments are qualitative, and intervention scores involve subjective assumptions.
 
 The models are intended to support structured reasoning and sensitivity analysis, not provide definitive predictions or policy recommendations.
-- [Epoch AI](https://epoch.ai/)
-- [International AI Safety Report](https://internationalaisafetyreport.org/)
-- [Governance of AI](https://www.governance.ai/)
