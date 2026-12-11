@@ -1,39 +1,56 @@
 # AGI Compass
-Independent educational prototype inspired by BlueDot's AGI Strategy course. Not affiliated with BlueDot.
 
-## Run
-Open index.html in any modern browser. No dependencies, keys or installation. Can be hosted via GitHub Pages.
+An interactive framework for exploring the strategic challenges surrounding Artificial General Intelligence (AGI), including AI competition, capability progress, systemic risks, and safety interventions.
 
-## Research question
-Under what assumptions can institutions make cooperation and layered safeguards more attractive and robust?
+## Overview
+
+AGI Compass is an educational project that uses simplified models and interactive simulations to examine strategic questions surrounding the development of advanced AI systems.
+
+It explores how competitive incentives, AI progress, potential risks, and layered safeguards interact, providing a structured way to reason about pathways toward safer AI development.
 
 ## Modules
-1. Competition: symmetric two-player payoff model. Cooperate dominates when shared marginal benefit + expected racing penalty > private racing advantage. Example defaults (3+1<5) imply racing; increasing the penalty to 3 flips the equilibrium.
-2. Progress: illustrative compound growth index, not AGI forecasts.
-3. Risks: qualitative assessment of concentration, disempowerment, and oversight; record evidence and counterarguments.
-4. Defence: product of conditional layer failures; stress test with a common-failure mixture. Defaults yield 12% conditional residual exposure and 29.6% under the 20% mixture. These are arithmetic illustrations, not real-world risk probabilities.
-5. Action: weighted scoring of hypothetical interventions, plus research notes export. All scores are subjective placeholders.
 
-## Research agenda before publishing
-- Read https://bluedot.org/courses/agi-strategy and relevant primary research linked below.
-- Replace placeholder assumptions with justified ranges where possible; cite sources and distinguish facts from judgments.
-- Compare game model with repeated games and institutional enforcement; document missing variables.
-- Write a short report with counterarguments, sensitivity results and one concrete next step.
-- Ask a reviewer to challenge the model. Disclose AI assistance when describing your contribution.
+### 1. Competition
+A two-player game-theoretic model exploring cooperation versus competitive AI development, including the effects of shared benefits and racing incentives.
+
+### 2. Progress
+An illustrative capability growth model for exploring alternative AI progress trajectories under different assumptions.
+
+### 3. Risks
+A qualitative framework for examining potential AGI-related risks, including concentration of power, disempowerment, and limitations in oversight.
+
+### 4. Defence
+A defence-in-depth model exploring how multiple safeguards interact, including the effects of correlated failures and common-cause risks.
+
+### 5. Strategic Interventions
+A weighted scoring framework for comparing hypothetical interventions aimed at improving the safety and governance of advanced AI development.
+
+## Methodology
+
+The project combines:
+- Game theory and strategic interaction.
+- Scenario-based capability modelling.
+- Qualitative AI risk analysis.
+- Defence-in-depth modelling.
+- Multi-criteria decision analysis.
+
+## Technology Stack
+
+- HTML5
+- CSS3
+- Vanilla JavaScript
+
+No external dependencies or API keys required.
+
+## Demo
+
+Run the netlify deployment link above.
 
 ## Limitations
-No empirical calibration, no predictive validity, no real-world risk probabilities. No external review. The model is deliberately small and does not represent actual labs or governments. Inputs are not saved automatically; export notes before closing.
 
-## Research sources and limitations
+AGI Compass is an exploratory educational prototype. Its quantitative parameters are illustrative rather than empirically calibrated. Capability trajectories are not AGI forecasts, risk assessments are qualitative, and intervention scores involve subjective assumptions.
 
-[BlueDot AGI Strategy](https://bluedot.org/courses/agi-strategy) · [METR](https://metr.org/) · [Epoch AI](https://epoch.ai/) · [International AI Safety Report](https://internationalaisafetyreport.org/) · [GovAI](https://www.governance.ai/)
-
-These are starting points for research, not sources of the toy parameters. This project is not affiliated with BlueDot. No real-world empirical calibration or external validation has been performed.
-
-## Source structure
-- `index.html`: page markup
-- `css/styles.css`: styling
-- `js/common.js`: shared DOM helpers
-- `js/competition.js`, `progress.js`, `risk.js`, `defence.js`, `interventions.js`: individual modules
-- `js/export.js`: research note download
-- `js/app.js`: initialization and event handling
+The models are intended to support structured reasoning and sensitivity analysis, not provide definitive predictions or policy recommendations.
+- [Epoch AI](https://epoch.ai/)
+- [International AI Safety Report](https://internationalaisafetyreport.org/)
+- [Governance of AI](https://www.governance.ai/)
