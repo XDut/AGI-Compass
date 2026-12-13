@@ -43,8 +43,21 @@ The project combines:
 
 Run the netlify deployment link above.
 
+## What I learned
+- With the default assumptions, both developers race even though mutual
+  cooperation pays more. A large enough penalty for breaking commitments
+  changes this.
+- Layered safeguards look much weaker when they can fail together: with the
+  defaults, residual exposure rises from 12% to 29.6%.
+- The intervention ranking depends more on the scores I assigned than on
+  the weights.
+
 ## Limitations
 
 AGI Compass is an exploratory prototype. Its quantitative parameters are illustrative rather than empirically calibrated. Capability trajectories are not AGI forecasts, risk assessments are qualitative, and intervention scores involve subjective assumptions.
+
+## Next steps
+- Justify each intervention score with a source.
+- Add a progress scenario where growth slows or jumps.
 
 The models are intended to support structured reasoning and sensitivity analysis, not provide definitive predictions or policy recommendations.
